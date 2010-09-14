@@ -8,17 +8,17 @@ The process of getting a definition from a reference is called resolving. All re
 
 <pre>
 <code>
-var module = ModuleDefinition.ReadModule ("Foo.dll");
+ModuleDefinition module = ModuleDefinition.ReadModule ("Foo.dll");
 
-var foo_bar = module.Types.First (t => t.FullName == "Foo.Bar");
-var baz = foo_bar.Methods.First (m => m.Name == "Baz");
+TypeDefinition foo_bar = module.Types.First (t => t.FullName == "Foo.Bar");
+MethodDefinition baz = foo_bar.Methods.First (m => m.Name == "Baz");
 
-var string_reference = baz.ReturnType;
+TypeReference string_reference = baz.ReturnType;
 
 // resolve into a definition:
 
-var string_definition = string_reference.Resolve ();
-var corlib = string_definition.Module;
+TypeDefinition string_definition = string_reference.Resolve ();
+ModuleDefinition corlib = string_definition.Module;
 </code>
 </pre>
 
