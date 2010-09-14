@@ -49,4 +49,4 @@ method.Parameters.Add (new ParameterDefinition (module.Import (typeof (string)))
 </code>
 </pre>
 
-Notice that Import is use to get a @TypeReference@ to @System.Object@, as the base type of the @Foo.Bar.Baz@ type. It's also use to set the return type of the @Bang@ method to @System.Void@, and to add it a parameter of type @System.String@.
+Notice that Import is used to get a @TypeReference@ to @System.Object@, as the base type of the @Foo.Bar.Baz@ type. It's also used to set the return type of the @Bang@ method to @System.Void@, and to add to it a parameter of type @System.String@.
