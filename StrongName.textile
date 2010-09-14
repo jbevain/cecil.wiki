@@ -1,0 +1,32 @@
+It's possible to modify a strong named assembly with Cecil, but to be able to be loaded, the assembly will have to be signed back. There's different options here.
+
+* By default, if you don't specify anything, the assembly will be saved in a <i>delay-signed</i> form. Cecil will make some room for the strong name, but it won't be present. You'll have to sign the assembly back with the <i>sn</i> tool that comes with either the .net sdk, or Mono.
+
+<pre>
+sn -R foo.dll
+</pre>
+
+On .net, you can add the assembly to the list of assemblies on which the .net runtime won't validate their strong name. That's also done through the <i>sn</i> tool:
+
+<pre>
+sn -Vr foo.dll
+</pre>
+
+* If you have access to the key pair, you can ask Cecil to sign it directly. That's done by specifying a @System.Reflection.StrongNameKeyPair@ when writing the module:
+
+<pre><code>
+var module = ...;
+
+module.Write ("Foo.dll", new WriterParameters {
+	StrongNameKeyPair = new StrongNameKeyPair ("Foo.snk") });
+</code></pre>
+
+* You could decide to remove the strong name completely. But it means that every assembly which references the one you're modifying will need to have its reference updated. To do that, you must clear its public key, and indicate that it's not signed:
+
+<pre><code>
+var assembly = ...;
+var name = assembly.Name;
+
+name.HasPublicKey = false;
+name.PublicKey = new byte [0];
+</code></pre>
