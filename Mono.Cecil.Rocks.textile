@@ -1,0 +1,1 @@
+Mono.Cecil.Rocks is an assembly which contains mostly extension methods and extra functionalities to Mono.Cecil that are not necessary in the core Mono.Cecil assembly. It provides helpers to migrate to the new code base, as well as new functionalities.
