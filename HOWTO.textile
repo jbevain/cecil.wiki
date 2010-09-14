@@ -20,7 +20,8 @@ h3. Open a module and browse its types
 
 h3. Check if a type has a certain custom attribute
 
-<pre><code>public bool TryGetCustomAttribute (TypeDefinition type, string attributeType, out CustomAttribute result)
+<pre><code>public static bool TryGetCustomAttribute (TypeDefinition type,
+    string attributeType, out CustomAttribute result)
 {
     result = null;
     if (!type.HasCustomAttributes)
@@ -39,7 +40,7 @@ h3. Check if a type has a certain custom attribute
 
 For a type defined as:
 
-<pre><code>[Foo.Ignore ("Not working it")]
+<pre><code>[Foo.Ignore ("Not working yet")]
 public class Fixture {
 }</pre></code>
 
