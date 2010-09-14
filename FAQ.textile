@@ -1,4 +1,4 @@
-* Can I use Cecil is my closed source proprietary application?
+h2. Can I use Cecil is my closed source proprietary application?
 
 Short answer: yes. You'll can read Cecil's [[License]].
 
