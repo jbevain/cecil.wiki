@@ -41,7 +41,7 @@ module.Types.Add (type);
 var method = new MethodDefinition (
 	"Bang",
 	MethodAttributes.Public | MethodAttributes.Static,
-	module.Import (typeof (int)));
+	module.Import (typeof (void)));
 
 type.Methods.Add (method);
 
