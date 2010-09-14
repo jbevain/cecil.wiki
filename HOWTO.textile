@@ -1,5 +1,7 @@
 * <a href="#browsetypes">Open a module and print its public types</a>
 * <a href="#checkattr">Check if a type has a certain custom attribute</a>
+* <a href="#getmetref">Get a method reference from an assembly</a>
+* <a href="#insertbefore">Insert an IL instruction before another</a>
 
 <a name="browsetypes"></a>
 
@@ -57,3 +59,35 @@ Usage:
 
     return (string) ignoreAttribute.ConstructorArguments [0];
 }</code></pre>
+
+<a name="getmetref"></a>
+
+h3. Get a method reference from an assembly
+
+To get a method reference to a method called "ShowText" inside a class called "SomeClass":
+
+<pre><code>MethodReference methodRef;
+
+foreach (TypeDefinition type in assembly.MainModule.Types)
+{
+    if (type.Name == "SomeClass")
+    {
+        foreach(MethodDefinition methodDef in type.Methods)
+	{						
+	    if (methodDef.Name == "ShowText")
+	        methodRef = assembly.MainModule.Import(methodDef);
+        }
+     }
+}</code></pre>
+
+<a name="insertbefore"></a>
+
+h3. Insert an IL instruction before another
+
+This will insert a call to a method reference as the first instruction in a method body:
+
+<pre><code>var processor = method.Body.GetILProcessor();
+var newInstruction = processor.Create(OpCodes.Call, someMethodReference);
+var firstInstruction = method.Body.Instructions[0];
+		
+processor.InsertBefore(firstInstruction, newInstruction);</code></pre>
