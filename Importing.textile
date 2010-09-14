@@ -16,7 +16,7 @@ var il = method.Body.GetILProcessor ();
 
 var ldstr = il.Create (OpCodes.Ldstr, method.Name);
 var call = il.Create (OpCodes.Call,
-	typeof (Console).GetMethod ("WriteLine", new [] { typeof (string) }));
+	method.Module.Import (typeof (Console).GetMethod ("WriteLine", new [] { typeof (string) })));
 
 il.InsertBefore (method.Body.Instructions [0], ldstr);
 il.InsertAfter (method.Body.Instructions [0], call);
