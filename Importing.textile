@@ -1,8 +1,8 @@
-When you're modifying an assembly, you usually want to inject code that calls into other assemblies. For instance, is you inject logging code, you want to add code that calls into a logger assembly. The process of creating a reference for code that lives outside the assembly you're working on is called «importing».
+When you're modifying an assembly, you usually want to inject code that calls into other assemblies. For instance, when you inject logging code, you'd want to add code that calls into a logger assembly. The process of creating a reference for code that lives outside the assembly you're working on is called «importing».
 
 References are scoped per @ModuleDefinition@. All Import methods are thus defined on @ModuleDefinition@, and are able to work on both the .net runtime type system (@System.Type@, @System.Reflection.MethodBase@, @System.Reflection.FieldInfo@), and the Cecil type system (@TypeReference@, @MethodReference@, @FieldReference@).
 
-The following example shows how to inject a call to @Console.WriteLine@at the top of the body of a @MethodDefinition@.
+The following example shows how to inject a call to @Console.WriteLine@ at the top of the body of a @MethodDefinition@.
 
 <pre>
 <code>
@@ -23,7 +23,7 @@ il.InsertAfter (method.Body.Instructions [0], call);
 </code>
 </pre>
 
-Importing gets really necessary whenever you're adding metadata to the assembly. Let's add a static class, which will contain a single static Method to a module.
+Importing gets really necessary whenever you're adding metadata to the assembly. Let's add to a module a static class, which will contain a single static method.
 
 <pre>
 <code>
