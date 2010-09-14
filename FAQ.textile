@@ -1,6 +1,6 @@
 h3. Can I use Cecil is my closed source proprietary application?
 
-Short answer: yes. You'll can read Cecil's [[License]].
+Short answer: yes. You can read Cecil's [[License]].
 
 h3. Cecil is part of Mono, can I use it on .net?
 
