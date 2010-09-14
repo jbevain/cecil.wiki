@@ -19,3 +19,5 @@ Changes to take care of:
 * There was an string indexer property on the @TypeDefinitionCollection@ that was used to retrieve a @TypeDefinition@ based on its full name. It has been replaced by the @ModuleDefinition.GetType@ method.
 
 * The custom attribute API changed quite a bit. The old model was somewhat more direct, but didn't provide enough information for all cases. Most of the code using the old cecil looks like @(string) attribute.ConstructorParameters [0]@. It has to be replaced with @(string) attribute.ConstructorArguments [0].Value@. @.ConstructorArgument [0]@ returns a @CustomAttributeArgument@ that has both a @TypeReference Type@ property and a @object Value@ property.
+
+* @CilWorker@ is no more, it has been renamed to @ILProcessor@, and you get one by calling @GetILProcessor@ on a @MethodBody@. 
