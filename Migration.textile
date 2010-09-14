@@ -8,6 +8,8 @@ Porting applications to the new Mono.Cecil is easy. We suggest you branch your p
 
 Changes to take care of:
 
+* @AssemblyFactory@ is no more, you can use the @ModuleDefinition.ReadModule@ and @AssemblyDefinition.ReadAssembly@ static methods, and call @Write@ on them to write them back.
+
 * @ModuleDefinition.Types@ now only returns top level (not nested) types. If you want to iterate over all the types defined in an assembly, you can use the extension method @Mono.Cecil.Rocks.ModuleDefinitionRocks.GetAllTypes (this ModuleDefinition self)@.
 
 * @ParameterDefinition.Sequence@ was a 1 based index of the parameter. It has been replaced by @ParameterDefinition.Index@ which is 0 based. To help porting your application, you can replace your usage of the @Sequence@ property to use the extension method @Mono.Cecil.Rocks.ParameterReferenceRocks.GetSequence (this ParameterReference self)@.
