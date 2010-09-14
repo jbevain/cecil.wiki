@@ -1,0 +1,58 @@
+* <a href="#browsetypes">Open a module and print its public types</a>
+* <a href="#checkattr">Check if a type has a certain custom attribute</a>
+
+<a name="browsetypes"></a>
+
+h3. Open a module and browse its types
+
+<pre><code>public void PrintTypes (string fileName)
+{
+    ModuleDefinition module = ModuleDefinition.ReadModule (fileName);
+    foreach (TypeDefinition type in module.Types) {
+        if (!type.IsPublic)
+            continue;
+
+        Console.WriteLine (type.FullName);
+    }
+}</code></pre>
+
+<a name="checkattr"></a>
+
+h3. Check if a type has a certain custom attribute
+
+<pre><code>public bool TryGetCustomAttribute (TypeDefinition type, string attributeType, out CustomAttribute result)
+{
+    result = null;
+    if (!type.HasCustomAttributes)
+        return false;
+
+    foreach (CustomAttribute attribute in type.CustomAttributes) {
+        if (attribute.Constructor.DeclaringType.FullName != attributeType)
+            continue;
+
+        result = attribute;
+        return true;
+    }
+
+    return false;
+}</code></pre>
+
+For a type defined as:
+
+<pre><code>[Foo.Ignore ("Not working it")]
+public class Fixture {
+}</pre></code>
+
+Usage:
+
+<pre><code>public static string GetIgnoreReason (TypeDefinition type)
+{
+    CustomAttribute ignoreAttribute;
+    if (!TryGetCustomAttribute (type, "Foo.IgnoreAttribute", out ignoreAttribute))
+        return string.Empty;
+
+   if (ignoreAttribute.ConstructorArguments.Count != 1)
+        return string.Empty;
+
+    return (string) ignoreAttribute.ConstructorArguments [0];
+}</code></pre>
