@@ -20,7 +20,7 @@ To use Mono.Cecil on Silverlight, you only have to compile it and define the @SI
 
 h3. Does Cecil work on the Compact Framework?
 
-To use Mono.Cecil on Silverlight, you only have to compile it and define the @CF@ compilation symbol. You won't be able to strong name assemblies either.
+To use Mono.Cecil on Compact Framework, you only have to compile it and define the @CF@ compilation symbol. You won't be able to strong name assemblies either.
 
 h3. Does Cecil support PE32+ assemblies?
 
