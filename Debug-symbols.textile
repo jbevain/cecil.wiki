@@ -5,4 +5,18 @@ Cecil support of debug symbols lives in two assemblies, Mono.Cecil.Pdb.dll and M
 
 From an API standpoint, there are two ways of interacting with debug symbols. The easiest is to simply pass `True` to @ReaderParameters.ReadSymbols@ or @WriterParameters.WriteSymbols@. Cecil will try to load the debug store support assembly depending on the runtime (pdb on .net, mdb on Mono) and read and write the appropriate symbols.
 
+The following example shows how to read and write an assembly with symbol file being rewritten.
+
+<pre>
+<code>
+var readerParameters = new ReaderParameters { ReadSymbols = true };
+var assemblyDefinition = AssemblyDefinition.ReadAssembly (fileName, readerParameters);
+
+// make required changes.
+
+var writerParameters = new WriterParameters { WriteSymbols = true };
+assemblyDefinition.Write (outputFile, writerParameters);
+</code>
+</pre>
+
 If you need more control, you can specify @ReaderParameters.SymbolReaderProvider@ and @WriterParameters.SymbolWriterProvider@. Those interfaces control respectively the creation of a @Mono.Cecil.Cil.ISymbolReader@ and a @Mono.Cecil.Cil.ISymbolWriter@ specific to the module.
