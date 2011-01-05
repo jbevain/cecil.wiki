@@ -29,4 +29,5 @@ var name = assembly.Name;
 
 name.HasPublicKey = false;
 name.PublicKey = new byte [0];
+module.Attributes &= ~ModuleAttributes.StrongNameSigned;
 </code></pre>
