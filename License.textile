@@ -1,7 +1,7 @@
 Mono.Cecil is licensed under the MIT/X11:
 
 <pre>
-Copyright (c) 2008 - 2010, Jb Evain
+Copyright (c) 2008 - 2011, Jb Evain
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
