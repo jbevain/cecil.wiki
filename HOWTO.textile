@@ -4,9 +4,10 @@
 
 <a name="browsetypes"></a>
 
-h3. Open a module and browse its types
+h3. Open a module and browse its top level types
 
-<pre><code>public void PrintTypes (string fileName)
+```csharp
+public void PrintTypes (string fileName)
 {
     ModuleDefinition module = ModuleDefinition.ReadModule (fileName);
     foreach (TypeDefinition type in module.Types) {
@@ -15,13 +16,14 @@ h3. Open a module and browse its types
 
         Console.WriteLine (type.FullName);
     }
-}</code></pre>
-
+}
+```
 <a name="checkattr"></a>
 
 h3. Check if a type has a certain custom attribute
 
-<pre><code>public static bool TryGetCustomAttribute (TypeDefinition type,
+```csharp
+public static bool TryGetCustomAttribute (TypeDefinition type,
     string attributeType, out CustomAttribute result)
 {
     result = null;
@@ -29,7 +31,7 @@ h3. Check if a type has a certain custom attribute
         return false;
 
     foreach (CustomAttribute attribute in type.CustomAttributes) {
-        if (attribute.Constructor.DeclaringType.FullName != attributeType)
+        if (attribute.AttributeType.FullName != attributeType)
             continue;
 
         result = attribute;
@@ -37,17 +39,21 @@ h3. Check if a type has a certain custom attribute
     }
 
     return false;
-}</code></pre>
+}
+```
 
 For a type defined as:
 
-<pre><code>[Foo.Ignore ("Not working yet")]
+```csharp
+[Foo.Ignore ("Not working yet")]
 public class Fixture {
-}</pre></code>
+}
+```
 
 Usage:
 
-<pre><code>public static string GetIgnoreReason (TypeDefinition type)
+```csharp
+public static string GetIgnoreReason (TypeDefinition type)
 {
     CustomAttribute ignoreAttribute;
     if (!TryGetCustomAttribute (type, "Foo.IgnoreAttribute", out ignoreAttribute))
@@ -56,8 +62,9 @@ Usage:
    if (ignoreAttribute.ConstructorArguments.Count != 1)
         return string.Empty;
 
-    return (string) ignoreAttribute.ConstructorArguments [0];
-}</code></pre>
+    return (string) ignoreAttribute.ConstructorArguments [0].Value;
+}
+```
 
 <a name="insertbefore"></a>
 
@@ -65,8 +72,10 @@ h3. Insert an IL instruction before another
 
 This will insert a call to a method reference as the first instruction in a method body:
 
-<pre><code>var processor = method.Body.GetILProcessor();
+```csharp
+var processor = method.Body.GetILProcessor();
 var newInstruction = processor.Create(OpCodes.Call, someMethodReference);
 var firstInstruction = method.Body.Instructions[0];
 		
-processor.InsertBefore(firstInstruction, newInstruction);</code></pre>
+processor.InsertBefore(firstInstruction, newInstruction);
+```
