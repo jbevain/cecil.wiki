@@ -1,72 +1,93 @@
-We're happy to see that Cecil is used in the following projects and products:
+We're happy to notice that the following projects and products are using Mono.Cecil. Please contact us to improve or correct this list.
 
 h3. Open Source
 
 * Compilers
-** vbnc: Mono's Visual Basic compiler.
-** brainfucker : A brainfuck compiler for the CLI.
-** JaCIL : A CLI to JVM Compiler.
-** Ja.NET: A JVM to CLI Compiler.
+** "vbnc":http://mono-project.com/VisualBasic: Mono's Visual Basic compiler.
+** "brainfucker":http://code.google.com/p/brainfucker/: A brainfuck compiler for the CLI.
+** "JaCIL":http://www.cs.rit.edu/~atg2335/project/: A CLI to JVM Compiler.
+** "Ja.NET":http://www.janetdev.org/: A JVM to CLI Compiler.
+** "Lexa-JSM":http://code.google.com/p/lexa-jsm/: A C# to JavaScript converter.
+
 * Decompilers
-** Cecil.Decompiler: Cecil.Decompiler is a library to decompile from CIL to C# or other languages based on Cecil.
-** Cecil Studio : Cecil Studio is an interface over Cecil and Cecil.Decompiler.
+** "ILSpy":http://www.ilspy.com: ILSpy is a Cecil based decompiler from the SharpDevelop team 
+** "Cecil.Decompiler":http://github.com/mono/cecil/tree/master/decompiler: Cecil.Decompiler is a library to decompile from CIL to C# or other languages based on Cecil.
+** "Cecil Studio":http://code.google.com/p/cecilstudio: Cecil Studio is an interface over Cecil and Cecil.Decompiler.
+
 * Code Quality & Metrics
-** Gendarme : Gendarme is a tool to find problems in programs.
-** Monoxide : Monoxide is an extensible assembly viewer.
-** DrivenMetrics: A .net command line metrics tool.
+** "Gendarme":http://mono-project.com/Gendarme: Gendarme is a tool to find problems in programs.
+** "Monoxide":http://mono-project.com/Monoxide: Monoxide is an extensible assembly viewer.
+** "DrivenMetrics":http://github.com/garrensmith/DrivenMetrics: A .net command line metrics tool.
+
 * Testing
-** MbUnit v3 / Gallio: The Gallio Automation Platform is an open, extensible, and neutral system for .NET that provides a common object model, runtime services and tools (such as test runners) that may be leveraged by any number of test frameworks.
+** "MbUnit v3 / Gallio":http://www.gallio.org/: The Gallio Automation Platform is an open, extensible, and neutral system for .NET that provides a common object model, runtime services and tools (such as test runners) that may be leveraged by any number of test frameworks.
+
 * Development Environment
-** SharpDevelop : #develop (short for SharpDevelop) is a free IDE for C#, VB.NET and Boo projects on Microsoft's .NET platform.
-** MonoDevelop : MonoDevelop is a free GNOME IDE primarily designed for C# and other .NET languages.
-** MonoUML : CIL Reverse Engineering plugin.
-** Reflexil : A plugin for Reflector that allows you to modify your assemblies.
-** LINQPad: A tool which lets you interactively query SQL databases with LINQ. 
+** "SharpDevelop":http://www.icsharpcode.net/OpenSource/SD/: #develop (short for SharpDevelop) is a free IDE for C#, VB.NET and Boo projects on Microsoft's .NET platform.
+** "MonoDevelop":http://www.monodevelop.com/: MonoDevelop is a free GNOME IDE primarily designed for C# and other .NET languages.
+** "MonoUML":http://www.monouml.org/doku.php/reverseengineering-cil: CIL Reverse Engineering plugin.
+** "Reflexil":http://sebastien.lebreton.free.fr/blog/: A plugin for Reflector that allows you to modify your assemblies.
+** "LINQPad":http://www.linqpad.net/: A tool which lets you interactively query SQL databases with LINQ. 
+
 * Aspect Weavers
-** AspectDNG : AspectDNG is a static .NET aspect weaver.
-** LinFu : A framework that adds mixins, inversion of control, DbC, and other language features to the Common Language Runtime.
-** SetPoint : SetPoint is yet another AOP engine.
-** Compose* : Compose* (or: ComposeStar) is a project that aims at enhancing the power of component- and object-based programming.
+** "AspectDNG":http://aspectdng.tigris.org/: AspectDNG is a static .NET aspect weaver.
+** "LinFu":http://code.google.com/p/linfu/: A framework that adds mixins, inversion of control, DbC, and other language features to the Common Language Runtime.
+** "SetPoint":http://setpoint.codehaus.org/: SetPoint is yet another AOP engine.
+** "Compose*":http://janus.cs.utwente.nl:8000/twiki/bin/view/Composer/WebHome: Compose* (or: ComposeStar) is a project that aims at enhancing the power of component- and object-based programming.
+
 * Assembly Manipulation
-** Mono Linker : The linker is a tool one can use to only ship the minimal possible set of functions that a set of programs might require to run as opposed to the full libraries.
-** Mono Merge : A tool to create one assembly from a set of assemblies.
-** mono-cil-strip: A tool to remove the bytecode of assemblies after they have been AOTed to reduce the binary side.
+** "Mono Linker":http://mono-project.com/Linker: The linker is a tool one can use to only ship the minimal possible set of functions that a set of programs might require to run as opposed to the full libraries.
+** "Mono Merge":http://github.com/mono/cecil/tree/master/merge: A tool to create one assembly from a set of assemblies.
+** "mono-cil-strip":http://github.com/mono/mono/tree/master/mcs/tools/cil-strip: A tool to remove the bytecode of assemblies after they have been AOTed to reduce the binary side.
+
 * Databases related
-** db4o : A native persistence solution for .net and Mono.
-** Euss : Evaluant Universal Storage Services (EUSS) is an extensible programming model and runtime components for building data aware solutions on the .Net platform.
+** "db4o":http://www.db4o.com/: A native persistence solution for .net and Mono.
+** "Euss":http://euss.evaluant.com/: Evaluant Universal Storage Services (EUSS) is an extensible programming model and runtime components for building data aware solutions on the .Net platform.
+
 * Obfuscators
-** Obfuscar : Obfuscar is a basic obfuscator for .NET assemblies.
-** SharpObfuscator : It is a Software Protection tool, designed to help .NET developers efficiently protect their software.
+** "Obfuscar":http://code.google.com/p/obfuscar/: Obfuscar is a basic obfuscator for .NET assemblies.
+** "SharpObfuscator":http://codeplex.com/SharpObfuscator: It is a Software Protection tool, designed to help .NET developers efficiently protect their software.
+
 * Other
-** mdb : Mono Managed Debugger.
-** WSPBuilder : A SharePoint Solution Package (WSP) creation tool for WSS 3.0 & MOSS 2007
+** "mdb/sdb":http://mono-project.com/Debugger: Mono Managed Debugger.
+** "WSPBuilder":http://www.codeplex.com/wspbuilder: A SharePoint Solution Package (WSP) creation tool for WSS 3.0 & MOSS 2007
 
 h3. Closed Source
 
 * Compilers 
-** MonoTouch: The mtouch tool which compiles CIL to native code uses Cecil and the Mono.Linker to reduce the application size.
-** Oxygene: RemObjects's Oxygene is a Pascal compiler for .net and Mono
-** Mainsoft CIL to Java bytecode compiler
-* Code Quality & Metrics and code browsing
-** NDepend
-** Reflector 5/6 Pro
-** Coverity Prevent
-** Kalistick
-** Exception Hunter
-* Profilers
-** NHProf: A profiler for NHibernate.
-** L2SProf: A profiler for Linq to Sql.
-** EFProf: A profiler for Entity Framework.
-** EQATEC Profiler: Free code profiler for both full .NET and .NET CF applications.
-* Object Relational Mappers
-** Telerik OpenAccess: Telerik OpenAccess is an Enterprise-grade .Net ORM that does the data access plumbing in desktop and web applications.  
-* Knowledge-Based Engineering 
-** Pacelab Suite: Knowledge-based engineering platform for multidisciplinary product modeling, design analysis, verification and optimization 
-* Obfuscators
-** Eazfuscator.NET: Free obfuscator for .NET platform
-** {smartassembly}: Commercial obfuscator
-** XapOptimizer: reduce the size of Silverlight xap files
-** XHEO DeployLX: Commercial obfuscator
-** DeepSea Obfuscator: Commercial obfuscator
+** "MonoTouch":http://monotouch.net/: The mtouch tool which compiles CIL to native code uses Cecil and the Mono.Linker to reduce the application size.
+** "Oxygene":http://remobjects.com/oxygene.aspx: RemObjects's Oxygene is a Pascal compiler for .net and Mono
+** "Mainsoft CIL to Java bytecode":http://dev.mainsoft.com/Default.aspx?tabid=130#MS_IL_to_Java_ByteCode_Compilation compiler
 
-All trademarks are the property of their respective owners.
+* Code Quality & Metrics and Code browsing
+** "NDepend":http://www.ndepend.com/
+** "Reflector Pro":http://www.red-gate.com/products/reflector/index.htm
+** "Coverity Prevent":http://www.coverity.com/products/
+** "Kalistick":http://www.kalistick.fr/
+** "Exception Hunter":http://www.red-gate.com/products/Exception_Hunter/index.htm
+** "Telerik JustCode":http://www.telerik.com/products/justcode.aspx
+
+* Profilers
+** "NHProf":http://nhprof.com/: A profiler for NHibernate.
+** "L2SProf":http://l2sprof.com/: A profiler for Linq to Sql.
+** "EFProf":http://efprof.com/: A profiler for Entity Framework.
+** "EQATEC Profiler":http://www.eqatec.com/tools/profiler: Free code profiler for both full .NET and .NET CF applications.
+
+* Object Relational Mappers
+** "Telerik OpenAccess":http://www.telerik.com/products/orm.aspx: Telerik OpenAccess is an Enterprise-grade .Net ORM that does the data access plumbing in desktop and web applications.  
+
+* Knowledge-Based Engineering 
+** "Pacelab Suite":http://www.pace.de/en/group.php?myid=2&subid=0&mydataid=5: Knowledge-based engineering platform for multidisciplinary product modeling, design analysis, verification and optimization 
+
+* Obfuscators
+** "Eazfuscator.NET":http://www.foss.kharkov.ua/g1/projects/eazfuscator/dotnet/: Free obfuscator for .NET platform
+** "{smartassembly}":http://www.smartassembly.com/: Commercial obfuscator
+** "XapOptimizer":http://www.componentone.com/SuperProducts/XapOptimizer/: reduce the size of Silverlight xap files
+** "XHEO DeployLX":http://xheo.com/products/code-protection: Commercial obfuscator
+** "DeepSea Obfuscator":http://www.deepseaobfuscator.com/: Commercial obfuscator
+** "CodeWall":http://www.codewall.com/: Commercial obfuscator
+
+* Others
+** "Telerik AssemblyMinifier":http://www.telerik.com/products/silverlight/getting-started/assembly-minifier.aspx: reduce the size of Silverlight xap files
+
+All trademarks and brands are the property of their respective owners.
