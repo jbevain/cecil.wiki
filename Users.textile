@@ -20,6 +20,7 @@ h3. Open Source
 ** "MonoUML":http://www.monouml.org/doku.php/reverseengineering-cil: CIL Reverse Engineering plugin.
 ** "Reflexil":http://sebastien.lebreton.free.fr/blog/: A plugin for Reflector that allows you to modify your assemblies.
 ** "LINQPad":http://www.linqpad.net/: A tool which lets you interactively query SQL databases with LINQ. 
+** "OpenWrap":http://www.openwrap.org/: OpenWrap is a package manager for .NET.
 
 * Code Quality & Metrics
 ** "Gendarme":http://mono-project.com/Gendarme: Gendarme is a tool to find problems in programs.
