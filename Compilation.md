@@ -5,7 +5,7 @@ The csproj files define a bunch of different configurations, such as:
 * net_2_0_Debug, net_2_0_Release
 * net_3_5_Debug, net_3_5_Release
 * net_4_0_Debug, net_4_0_Release
-* silverlight_Debug, silverlight_Debug
+* silverlight_Debug, silverlight_Release
 * winphone_Debug, winphone_Release
 
 If you need to adjust the Compilation to suit your needs, the following symbols need to be defined, depending on the version of .net you target:
