@@ -35,6 +35,7 @@ h3. Open Source
 * Testing
 ** "MbUnit v3 / Gallio":http://www.gallio.org/: The Gallio Automation Platform is an open, extensible, and neutral system for .NET that provides a common object model, runtime services and tools (such as test runners) that may be leveraged by any number of test frameworks.
 ** "MoMA":http://www.mono-project.com/MoMA: The Mono Migration Analyzer (MoMA) tool helps you identify issues you may have when porting your .Net application to Mono.
+** "OpenCover":http://sawilde.github.com/opencover/: An open source code coverage tool.
 
 * Aspect Weavers
 ** "AspectDNG":http://aspectdng.tigris.org/: AspectDNG is a static .NET aspect weaver.
