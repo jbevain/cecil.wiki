@@ -81,6 +81,7 @@ h3. Closed Source
 ** "Nitriq":http://www.nitriq.com/: Nitriq Code Analysis helps .Net developers perform thorough code reviews.
 ** "Kalistick":http://www.kalistick.fr/
 ** "Exception Hunter":http://www.red-gate.com/products/Exception_Hunter/index.htm
+** "Telerik JustDecompile":http://www.telerik.com/products/decompiling.aspx
 ** "Telerik JustCode":http://www.telerik.com/products/justcode.aspx
 
 * Profilers
