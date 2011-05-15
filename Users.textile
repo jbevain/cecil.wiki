@@ -37,6 +37,7 @@ h3. Open Source
 ** "OpenCover":http://sawilde.github.com/opencover/: An open source code coverage tool.
 
 * Aspect Weavers
+** "SheepAOP":http://sheepaop.codeplex.com/: SheepAOP is yet another AOP tool for the .NET environment, inspired by AspectJ.
 ** "AspectDNG":http://aspectdng.tigris.org/: AspectDNG is a static .NET aspect weaver.
 ** "LinFu":http://code.google.com/p/linfu/: A framework that adds mixins, inversion of control, DbC, and other language features to the Common Language Runtime.
 ** "SetPoint":http://setpoint.codehaus.org/: SetPoint is yet another AOP engine.
