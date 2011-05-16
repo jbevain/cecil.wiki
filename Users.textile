@@ -43,6 +43,7 @@ h3. Open Source
 ** "SetPoint":http://setpoint.codehaus.org/: SetPoint is yet another AOP engine.
 ** "Compose*":http://janus.cs.utwente.nl:8000/twiki/bin/view/Composer/WebHome: Compose* (or: ComposeStar) is a project that aims at enhancing the power of component- and object-based programming.
 ** "PostCrap":http://postcrap.codeplex.com/: PostCrap is a flyweight attribute based aspect injection .NET post compiler.
+** "NSurgeon":http://nsurgeon.codeplex.com/: A static aspect weaver.
 
 * Assembly Manipulation
 ** "Mono Linker":http://mono-project.com/Linker: The linker is a tool one can use to only ship the minimal possible set of functions that a set of programs might require to run as opposed to the full libraries.
