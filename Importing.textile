@@ -4,8 +4,7 @@ References are scoped per @ModuleDefinition@. All Import methods are thus define
 
 The following example shows how to inject a call to @Console.WriteLine@ at the top of the body of a @MethodDefinition@.
 
-<pre>
-<code>
+```csharp
 using Mono.Cecil;
 using Mono.Cecil.Cil;
 
@@ -21,13 +20,10 @@ var call = il.Create (OpCodes.Call,
 
 il.InsertBefore (method.Body.Instructions [0], ldstr);
 il.InsertAfter (method.Body.Instructions [0], call);
-</code>
-</pre>
-
+```
 Importing gets really necessary whenever you're adding metadata to the assembly. Let's add to a module a static class, which will contain a single static method.
 
-<pre>
-<code>
+```csharp
 var module = GetModuleDefinition (...);
 
 var type = new TypeDefinition (
@@ -46,8 +42,6 @@ var method = new MethodDefinition (
 type.Methods.Add (method);
 
 method.Parameters.Add (new ParameterDefinition (module.Import (typeof (string))));
-
-</code>
-</pre>
+```
 
 Notice that Import is used to get a @TypeReference@ to @System.Object@, as the base type of the @Foo.Bar.Baz@ type. It's also used to set the return type of the @Bang@ method to @System.Void@, and to add to it a parameter of type @System.String@.
