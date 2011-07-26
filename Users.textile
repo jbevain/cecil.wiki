@@ -19,7 +19,7 @@ h3. Open Source
 ** "SharpDevelop":http://www.icsharpcode.net/OpenSource/SD/: #develop (short for SharpDevelop) is a free IDE for C#, VB.NET and Boo projects on Microsoft's .NET platform.
 ** "MonoDevelop":http://www.monodevelop.com/: MonoDevelop is a free GNOME IDE primarily designed for C# and other .NET languages.
 ** "MonoUML":http://www.monouml.org/doku.php/reverseengineering-cil: CIL Reverse Engineering plugin.
-** "Reflexil":http://sebastien.lebreton.free.fr/blog/: A plugin for Reflector that allows you to modify your assemblies.
+** "Reflexil":http://reflexil.net/: A plugin for Reflector that allows you to modify your assemblies.
 ** "LINQPad":http://www.linqpad.net/: A tool which lets you interactively query SQL databases with LINQ. 
 
 * Code Quality & Metrics
