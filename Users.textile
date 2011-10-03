@@ -52,6 +52,7 @@ h3. Open Source
 ** "mono-cil-strip":http://github.com/mono/mono/tree/master/mcs/tools/cil-strip: A tool to remove the bytecode of assemblies after they have been AOTed to reduce the binary side.
 ** "ExePack":http://exepack.codeplex.com/: Exepack.NET is executable file compressor for .NET Framework.
 ** "IL-Repack":http://code.google.com/p/il-repack/: IL-Repack is an ILMerge clone.
+** "CInject":http://codeinject.codeplex.com/: Allows code injection into any managed assembly without disassembling and recompiling it.
 
 * Databases related
 ** "db4o":http://www.db4o.com/: A native persistence solution for .net and Mono.
