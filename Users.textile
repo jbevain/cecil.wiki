@@ -108,7 +108,8 @@ h3. Closed Source
 ** "DeepSea Obfuscator":http://www.deepseaobfuscator.com/: Commercial obfuscator
 ** "CodeWall":http://www.codewall.com/: Commercial obfuscator
 
-* Others
-** "Telerik AssemblyMinifier":http://www.telerik.com/products/silverlight/getting-started/assembly-minifier.aspx: reduce the size of Silverlight xap files
+* Assembly manipulation
+** "Telerik AssemblyMinifier":http://www.telerik.com/products/silverlight/getting-started/assembly-minifier.aspx: reduce the size of Silverlight zap files
+** "GPU.NET":http://www.tidepowerd.com/: instrument assemblies to specific code on the GPU.
 
 All trademarks and brands are the property of their respective owners.
