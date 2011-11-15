@@ -83,6 +83,7 @@ h3. Closed Source
 ** "Reflector Pro":http://www.red-gate.com/products/reflector/index.htm
 ** "Coverity Prevent":http://www.coverity.com/products/
 ** "Nitriq":http://www.nitriq.com/: Nitriq Code Analysis helps .Net developers perform thorough code reviews.
+** "Structure101":http://www.headwaysoftware.com/products/?code=Structure101: Software architecture refactoring and management for .net.
 ** "Kalistick":http://www.kalistick.fr/
 ** "Exception Hunter":http://www.red-gate.com/products/Exception_Hunter/index.htm
 ** "Telerik JustDecompile":http://www.telerik.com/products/decompiling.aspx
