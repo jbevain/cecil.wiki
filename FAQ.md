@@ -25,3 +25,7 @@ To use Mono.Cecil on Compact Framework, you only have to compile it and define t
 h3. Does Cecil support PE32+ assemblies?
 
 Cecil has support for both AMD64 and IA64 specific assemblies. Just set the Architecture property of the module to the appropriate TargetArchitecture enumeration member.
+
+h3. Does Cecil support mixed mode assemblies?
+
+Cecil can read mixed mode assemblies, but writing mixed mode assemblies is not supported.
