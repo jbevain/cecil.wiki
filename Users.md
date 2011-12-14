@@ -88,6 +88,7 @@ h3. Closed Source
 ** "Exception Hunter":http://www.red-gate.com/products/Exception_Hunter/index.htm
 ** "Telerik JustDecompile":http://www.telerik.com/products/decompiling.aspx
 ** "Telerik JustCode":http://www.telerik.com/products/justcode.aspx
+** "NCrunch":http://www.ncrunch.net/: NCrunch is an automated parallel continuous testing tool for Visual Studio .NET.
 
 * Profilers
 ** "NHProf":http://nhprof.com/: A profiler for NHibernate.
