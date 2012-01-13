@@ -96,6 +96,7 @@ We're happy to notice that the following projects and products are using Mono.Ce
 * [L2SProf](http://l2sprof.com/): A profiler for Linq to Sql.
 * [EFProf](http://efprof.com/): A profiler for Entity Framework.
 * [EQATEC Profiler](http://www.eqatec.com/tools/profiler): Free code profiler for both full .NET and .NET CF applications.
+* [.NET Perf](http://www.dotnetperf.com/): Free code profiler.
 
 ### Object Relational Mappers
 * [Telerik OpenAccess](http://www.telerik.com/products/orm.aspx): Telerik OpenAccess is an Enterprise-grade .Net ORM that does the data access plumbing in desktop and web applications.  
