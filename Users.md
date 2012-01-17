@@ -90,6 +90,7 @@ We're happy to notice that the following projects and products are using Mono.Ce
 * [Telerik JustDecompile](http://www.telerik.com/products/decompiling.aspx)
 * [Telerik JustCode](http://www.telerik.com/products/justcode.aspx)
 * [NCrunch](http://www.ncrunch.net/): NCrunch is an automated parallel continuous testing tool for Visual Studio .NET.
+* [BugAid](http://www.bugaidsoftware.com/): BugAid is an extension for Visual Studio that can help you whenever you debug C# code.
 
 ### Profilers
 * [NHProf](http://nhprof.com/): A profiler for NHibernate.
