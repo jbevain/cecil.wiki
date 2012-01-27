@@ -21,6 +21,7 @@ We're happy to notice that the following projects and products are using Mono.Ce
 * [MonoUML](http://www.monouml.org/doku.php/reverseengineering-cil): CIL Reverse Engineering plugin.
 * [Reflexil](http://reflexil.net/): A plugin for Reflector that allows you to modify your assemblies.
 * [LINQPad](http://www.linqpad.net/): A tool which lets you interactively query SQL databases with LINQ. 
+* [NDasm](http://ndasm.codeplex.com/): Visual Studio add-in that displays the IL of .net methods.
 
 ### Code Quality & Metrics
 * [Gendarme](http://mono-project.com/Gendarme): Gendarme is a tool to find problems in programs.
