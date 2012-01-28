@@ -54,7 +54,7 @@ We're happy to notice that the following projects and products are using Mono.Ce
 * [ExePack](http://exepack.codeplex.com/): Exepack.NET is executable file compressor for .NET Framework.
 * [IL-Repack](http://code.google.com/p/il-repack/): IL-Repack is an ILMerge clone.
 * [CInject](http://codeinject.codeplex.com/): Allows code injection into any managed assembly without disassembling and recompiling it. Ships with dynamic Logging, Performance and Runtime Intelligence injectors and includes [Quick Guide & Samples](http://www.ganshani.com/applications/cinject-code-injector/)
-* [Fody](http://code.google.com/p/fody/wiki/Overview): Fory provides the plumbing to write assemblies manipulation as part of the Visual Studio build.
+* [Fody](http://code.google.com/p/fody/wiki/Overview): Fody provides the plumbing to write assemblies manipulation as part of the Visual Studio build.
 
 ### Databases related
 * [db4o](http://www.db4o.com/): A native persistence solution for .net and Mono.
