@@ -46,7 +46,6 @@ We're happy to notice that the following projects and products are using Mono.Ce
 * [Compose*](http://janus.cs.utwente.nl:8000/twiki/bin/view/Composer/WebHome): ComposeStar is a project that aims at enhancing the power of component- and object-based programming.
 * [PostCrap](http://postcrap.codeplex.com/): PostCrap is a flyweight attribute based aspect injection .NET post compiler.
 * [NSurgeon](http://nsurgeon.codeplex.com/): A static aspect weaver.
-* [Fody](http://code.google.com/p/fody/): A plugin based tool for IL Weaving and AOP.
 
 ### Assembly Manipulation
 * [Mono Linker](http://mono-project.com/Linker): The linker is a tool one can use to only ship the minimal possible set of functions that a set of programs might require to run as opposed to the full libraries.
@@ -55,7 +54,7 @@ We're happy to notice that the following projects and products are using Mono.Ce
 * [ExePack](http://exepack.codeplex.com/): Exepack.NET is executable file compressor for .NET Framework.
 * [IL-Repack](http://code.google.com/p/il-repack/): IL-Repack is an ILMerge clone.
 * [CInject](http://codeinject.codeplex.com/): Allows code injection into any managed assembly without disassembling and recompiling it. Ships with dynamic Logging, Performance and Runtime Intelligence injectors and includes [Quick Guide & Samples](http://www.ganshani.com/applications/cinject-code-injector/)
-* [Fory](http://code.google.com/p/fody/wiki/Overview): Fory provides the plumbing to write assemblies manipulation as part of the VisualStudio build.
+* [Fody](http://code.google.com/p/fody/wiki/Overview): Fory provides the plumbing to write assemblies manipulation as part of the Visual Studio build.
 
 ### Databases related
 * [db4o](http://www.db4o.com/): A native persistence solution for .net and Mono.
