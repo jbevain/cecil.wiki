@@ -85,16 +85,19 @@ We're happy to notice that the following projects and products are using Mono.Ce
 
 ### Code Quality & Metrics, Code Browsers and Decompilers 
 * [NDepend](http://www.ndepend.com/)
-* [Reflector Pro](http://www.red-gate.com/products/reflector/index.htm)
 * [Coverity Prevent](http://www.coverity.com/products/)
 * [Nitriq](http://www.nitriq.com/): Nitriq Code Analysis helps .Net developers perform thorough code reviews.
 * [Structure101](http://www.headwaysoftware.com/products/?code=Structure101): Software architecture refactoring and management for .net.
 * [Kalistick](http://www.kalistick.fr/)
 * [Exception Hunter](http://www.red-gate.com/products/Exception_Hunter/index.htm)
-* [Telerik JustDecompile](http://www.telerik.com/products/decompiling.aspx)
 * [Telerik JustCode](http://www.telerik.com/products/justcode.aspx)
 * [NCrunch](http://www.ncrunch.net/): NCrunch is an automated parallel continuous testing tool for Visual Studio .NET.
 * [BugAid](http://www.bugaidsoftware.com/): BugAid is an extension for Visual Studio that can help you whenever you debug C# code.
+
+### Decompilers
+* [Reflector Pro](http://www.red-gate.com/products/reflector/index.htm)
+* [Telerik JustDecompile](http://www.telerik.com/products/decompiling.aspx)
+* [CodeReflect](http://www.devextras.com/decompiler/)
 
 ### Profilers
 * [NHProf](http://nhprof.com/): A profiler for NHibernate.
