@@ -83,7 +83,7 @@ We're happy to notice that the following projects and products are using Mono.Ce
 * [Oxygene](http://remobjects.com/oxygene.aspx): RemObjects's Oxygene is a Pascal compiler for .net and Mono
 * [Mainsoft CIL to Java bytecode](http://dev.mainsoft.com/Default.aspx?tabid=130#MS_IL_to_Java_ByteCode_Compilation compiler)
 
-### Code Quality & Metrics, Code Browsers and Decompilers 
+### Code Quality & Metrics, Code Browsers
 * [NDepend](http://www.ndepend.com/)
 * [Coverity Prevent](http://www.coverity.com/products/)
 * [Nitriq](http://www.nitriq.com/): Nitriq Code Analysis helps .Net developers perform thorough code reviews.
