@@ -37,6 +37,7 @@ We're happy to notice that the following projects and products are using Mono.Ce
 * [MbUnit v3 / Gallio](http://www.gallio.org/): The Gallio Automation Platform is an open, extensible, and neutral system for .NET that provides a common object model, runtime services and tools (such as test runners) that may be leveraged by any number of test frameworks.
 * [MoMA](http://www.mono-project.com/MoMA): The Mono Migration Analyzer (MoMA) tool helps you identify issues you may have when porting your .Net application to Mono.
 * [OpenCover](http://sawilde.github.com/opencover/): An open source code coverage tool.
+* [NinjaTurtles](http://ninjaturtles.codeplex.com/): .NET/Mono mutation testing.
 
 ### Aspect Weavers
 * [SheepAOP](http://sheepaop.codeplex.com/): SheepAOP is yet another AOP tool for the .NET environment, inspired by AspectJ.
