@@ -66,9 +66,6 @@ We're happy to notice that the following projects and products are using Mono.Ce
 * [SharpObfuscator](http://codeplex.com/SharpObfuscator): It is a Software Protection tool, designed to help .NET developers efficiently protect their software.
 * [Confuser](http://confuser.codeplex.com/): Confuser is a obfuscator for .NET.
 
-### Deobfuscators
-* [de4dot](https://github.com/0xd4d/de4dot/): Supports many .NET obfuscators, control flow deobfuscation, string decryption, etc.
-
 ### Other
 * [mdb/sdb](http://mono-project.com/Debugger): Mono Managed Debugger.
 * [WSPBuilder](http://www.codeplex.com/wspbuilder): A SharePoint Solution Package (WSP) creation tool for WSS 3.0 & MOSS 2007
