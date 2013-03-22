@@ -59,7 +59,7 @@ We're happy to notice that the following projects and products are using Mono.Ce
 
 ### Databases related
 * [db4o](http://www.db4o.com/): A native persistence solution for .net and Mono.
-* [Euss](http://euss.evaluant.com/): Evaluant Universal Storage Services (EUSS) is an extensible programming model and runtime components for building data aware solutions on the .Net platform.
+* [USS](http://uss.codeplex.com/): Universal Storage Services (USS) is an extensible programming model and runtime components for building data aware solutions on the .Net platform.
 
 ### Obfuscators
 * [Obfuscar](http://code.google.com/p/obfuscar/): Obfuscar is a basic obfuscator for .NET assemblies.
