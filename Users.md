@@ -8,6 +8,7 @@ We're happy to notice that the following projects and products are using Mono.Ce
 * [JaCIL](http://www.cs.rit.edu/~atg2335/project/): A CLI to JVM Compiler.
 * [Ja.NET](http://www.janetdev.org/): A JVM to CLI Compiler.
 * [JSIL](https://github.com/kevingadd/JSIL): A IL to JavaScript compiler.
+* [WebSharper](http://www.websharper.com/home): a F# to JavaScript compiler.
 * [Lexa-JSM](http://code.google.com/p/lexa-jsm/): A C# to JavaScript converter.
 
 ### Decompilers
