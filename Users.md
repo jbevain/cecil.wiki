@@ -4,12 +4,12 @@ We're happy to notice that the following projects and products are using Mono.Ce
 
 ### Compilers
 * [vbnc](http://mono-project.com/VisualBasic): Mono's Visual Basic compiler.
-* [brainfucker](http://code.google.com/p/brainfucker/): A brainfuck compiler for the CLI.
-* [JaCIL](http://www.cs.rit.edu/~atg2335/project/): A CLI to JVM Compiler.
-* [Ja.NET](http://www.janetdev.org/): A JVM to CLI Compiler.
-* [JSIL](https://github.com/kevingadd/JSIL): A IL to JavaScript compiler.
-* [WebSharper](http://www.websharper.com/home): a F# to JavaScript compiler.
-* [Lexa-JSM](http://code.google.com/p/lexa-jsm/): A C# to JavaScript converter.
+* [brainfucker](http://code.google.com/p/brainfucker/): A Brainfuck compiler for the CLI.
+* [JaCIL](http://www.cs.rit.edu/~atg2335/project/): A CLI-to-JVM Compiler.
+* [Ja.NET](http://www.janetdev.org/): A JVM-to-CLI Compiler.
+* [JSIL](https://github.com/kevingadd/JSIL): A CIL-to-JavaScript compiler.
+* [WebSharper](http://www.websharper.com/home): a F#-to-JavaScript compiler.
+* [Lexa-JSM](http://code.google.com/p/lexa-jsm/): A C#-to-JavaScript converter.
 
 ### Decompilers
 * [ILSpy](http://www.ilspy.com): ILSpy is a Cecil based decompiler from the SharpDevelop team 
@@ -20,14 +20,14 @@ We're happy to notice that the following projects and products are using Mono.Ce
 * [SharpDevelop](http://www.icsharpcode.net/OpenSource/SD/): #develop (short for SharpDevelop) is a free IDE for C#, VB.NET and Boo projects on Microsoft's .NET platform.
 * [MonoDevelop](http://www.monodevelop.com/): MonoDevelop is a free GNOME IDE primarily designed for C# and other .NET languages.
 * [MonoUML](http://www.monouml.org/doku.php/reverseengineering-cil): CIL Reverse Engineering plugin.
-* [Reflexil](http://reflexil.net/): A plugin for Reflector that allows you to modify your assemblies.
+* [Reflexil](http://reflexil.net/): A plugin for .NET Reflector that allows you to modify your assemblies.
 * [LINQPad](http://www.linqpad.net/): A tool which lets you interactively query SQL databases with LINQ. 
-* [NDasm](http://ndasm.codeplex.com/): Visual Studio add-in that displays the IL of .net methods.
+* [NDasm](http://ndasm.codeplex.com/): Visual Studio add-in that displays the CIL of .NET methods.
 
 ### Code Quality & Metrics
 * [Gendarme](http://mono-project.com/Gendarme): Gendarme is a tool to find problems in programs.
 * [Monoxide](http://mono-project.com/Monoxide): Monoxide is an extensible assembly viewer.
-* [DrivenMetrics](http://github.com/garrensmith/DrivenMetrics): A .net command line metrics tool.
+* [DrivenMetrics](http://github.com/garrensmith/DrivenMetrics): A .NET command line metrics tool.
 * [Lokad Shared Libraries](http://code.google.com/p/lokad-shared-libraries/): Libraries and guidance for building .NET applications efficiently.
 
 ### Documentation
@@ -36,7 +36,7 @@ We're happy to notice that the following projects and products are using Mono.Ce
 
 ### Testing
 * [MbUnit v3 / Gallio](http://www.gallio.org/): The Gallio Automation Platform is an open, extensible, and neutral system for .NET that provides a common object model, runtime services and tools (such as test runners) that may be leveraged by any number of test frameworks.
-* [MoMA](http://www.mono-project.com/MoMA): The Mono Migration Analyzer (MoMA) tool helps you identify issues you may have when porting your .Net application to Mono.
+* [MoMA](http://www.mono-project.com/MoMA): The Mono Migration Analyzer (MoMA) tool helps you identify issues you may have when porting your .NET application to Mono.
 * [OpenCover](http://sawilde.github.com/opencover/): An open source code coverage tool.
 * [NinjaTurtles](http://ninjaturtles.codeplex.com/): .NET/Mono mutation testing.
 
@@ -55,22 +55,22 @@ We're happy to notice that the following projects and products are using Mono.Ce
 * [mono-cil-strip](http://github.com/mono/mono/tree/master/mcs/tools/cil-strip): A tool to remove the bytecode of assemblies after they have been AOTed to reduce the binary side.
 * [ExePack](http://exepack.codeplex.com/): Exepack.NET is executable file compressor for .NET Framework.
 * [IL-Repack](http://code.google.com/p/il-repack/): IL-Repack is an ILMerge clone.
-* [CInject](http://codeinject.codeplex.com/): Allows code injection into any managed assembly without disassembling and recompiling it. Ships with dynamic Logging, Performance and Runtime Intelligence injectors and includes [Quick Guide & Samples](http://www.ganshani.com/applications/cinject-code-injector/)
+* [CInject](http://codeinject.codeplex.com/): Allows code injection into any managed assembly without disassembling and recompiling it. It ships with dynamic logging, performance and runtime intelligence injectors and includes [Quick Guide & Samples](http://www.ganshani.com/applications/cinject-code-injector/)
 * [Fody](http://code.google.com/p/fody/wiki/Overview): Fody provides the plumbing to write assemblies manipulation as part of the Visual Studio build.
 
 ### Databases related
-* [db4o](http://www.db4o.com/): A native persistence solution for .net and Mono.
-* [USS](http://uss.codeplex.com/): Universal Storage Services (USS) is an extensible programming model and runtime components for building data aware solutions on the .Net platform.
+* [db4o](http://www.db4o.com/): A native persistence solution for .NET and Mono.
+* [USS](http://uss.codeplex.com/): Universal Storage Services (USS) is an extensible programming model and runtime components for building data aware solutions on the .NET platform.
 
 ### Obfuscators
 * [Obfuscar](http://code.google.com/p/obfuscar/): Obfuscar is a basic obfuscator for .NET assemblies.
-* [SharpObfuscator](http://codeplex.com/SharpObfuscator): It is a Software Protection tool, designed to help .NET developers efficiently protect their software.
+* [SharpObfuscator](http://codeplex.com/SharpObfuscator): It is a software protection tool, designed to help .NET developers efficiently protect their software.
 * [Confuser](http://confuser.codeplex.com/): Confuser is a obfuscator for .NET.
 
 ### Other
 * [mdb/sdb](http://mono-project.com/Debugger): Mono Managed Debugger.
 * [WSPBuilder](http://www.codeplex.com/wspbuilder): A SharePoint Solution Package (WSP) creation tool for WSS 3.0 & MOSS 2007
-* [XAML Power Toys](http://karlshifflett.wordpress.com/xaml-power-toys/): XAML Power Toys is a Visual Studio 2008 SP1 Add-In or a Visual Studio 2010 Add-In that empowers WPF & Silverlight developers while working in the XAML editor.
+* [XAML Power Toys](http://karlshifflett.wordpress.com/xaml-power-toys/): XAML Power Toys is a Visual Studio 2008 SP1 add-in or a Visual Studio 2010 add-in that empowers WPF and Silverlight developers while working in the XAML editor.
 * [PowerShell Community Extensions](http://pscx.codeplex.com/): PowerShell Community Extensions (PSCX) is aimed at providing a widely useful set of additional cmdlets, providers, aliases, filters, functions and scripts for Windows PowerShell that members of the community have expressed interest in.
 * [Community Kit for SharePoint](http://cks.codeplex.com/): The Community Kit for SharePoint is a set of best practices, templates, Web Parts, tools, and source code that enables practically anyone to create a community website based on SharePoint technology for practically any group of people with a common interest.
 
@@ -78,15 +78,15 @@ We're happy to notice that the following projects and products are using Mono.Ce
 
 ### Compilers 
 * [MonoTouch](http://monotouch.net/): The mtouch tool which compiles CIL to native code uses Cecil and the Mono.Linker to reduce the application size.
-* [Mono for Android](http://mono-android.net/): The mandroid tool uses Cecil and the Mono.Linker to reduce the application size.
-* [Oxygene](http://remobjects.com/oxygene.aspx): RemObjects's Oxygene is a Pascal compiler for .net and Mono
+* [Mono for Android](http://mono-android.net/): The Mandroid tool uses Cecil and the Mono.Linker to reduce the application size.
+* [Oxygene](http://remobjects.com/oxygene.aspx): RemObjects's Oxygene is a Pascal compiler for .NET and Mono
 * [Mainsoft CIL to Java bytecode](http://dev.mainsoft.com/Default.aspx?tabid=130#MS_IL_to_Java_ByteCode_Compilation compiler)
 
 ### Code Quality & Metrics, Code Browsers
 * [NDepend](http://www.ndepend.com/)
 * [Coverity Prevent](http://www.coverity.com/products/)
-* [Nitriq](http://www.nitriq.com/): Nitriq Code Analysis helps .Net developers perform thorough code reviews.
-* [Structure101](http://www.headwaysoftware.com/products/?code=Structure101): Software architecture refactoring and management for .net.
+* [Nitriq](http://www.nitriq.com/): Nitriq Code Analysis helps .NET developers perform thorough code reviews.
+* [Structure101](http://www.headwaysoftware.com/products/?code=Structure101): Software architecture refactoring and management for .NET.
 * [Kalistick](http://www.kalistick.fr/)
 * [Exception Hunter](http://www.red-gate.com/products/Exception_Hunter/index.htm)
 * [Telerik JustCode](http://www.telerik.com/products/justcode.aspx)
@@ -100,13 +100,13 @@ We're happy to notice that the following projects and products are using Mono.Ce
 
 ### Profilers
 * [NHProf](http://nhprof.com/): A profiler for NHibernate.
-* [L2SProf](http://l2sprof.com/): A profiler for Linq to Sql.
+* [L2SProf](http://l2sprof.com/): A profiler for LINQ to SQL.
 * [EFProf](http://efprof.com/): A profiler for Entity Framework.
 * [EQATEC Profiler](http://www.eqatec.com/tools/profiler): Free code profiler for both full .NET and .NET CF applications.
 * [.NET Perf](http://www.dotnetperf.com/): Free code profiler.
 
 ### Object Relational Mappers
-* [Telerik OpenAccess](http://www.telerik.com/products/orm.aspx): Telerik OpenAccess is an Enterprise-grade .Net ORM that does the data access plumbing in desktop and web applications.  
+* [Telerik OpenAccess](http://www.telerik.com/products/orm.aspx): Telerik OpenAccess is an enterprise-grade .NET ORM that does the data access plumbing in desktop and web applications.  
 
 ### Knowledge-Based Engineering 
 * [Pacelab Suite](http://www.pace.de/en/group.php?myid=2&subid=0&mydataid=5): Knowledge-based engineering platform for multidisciplinary product modeling, design analysis, verification and optimization 
