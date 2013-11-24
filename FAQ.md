@@ -2,17 +2,17 @@
 
 Short answer: yes. You can read Cecil's [[License]].
 
-### Cecil is part of Mono, can I use it on .net?
+### Cecil is part of Mono, can I use it on .NET?
 
 Yes, definitely.
 
-### Does Cecil support .net 4.0?
+### Does Cecil support .NET 4.0?
 
 Yes, without any issue.
 
-### Can I manipulate a .net 2.0 assembly with Cecil on .net 4.0?
+### Can I manipulate a .NET 2.0 assembly with Cecil on .NET 4.0?
 
-Yes, Cecil is independent of  the runtime. You can write and load .net 2.0 assemblies in .net 4.0, and the other way around.
+Yes, Cecil is independent of the runtime. You can write and load .NET 2.0 assemblies in .NET 4.0, and the other way around.
 
 ### Does Cecil work on Silverlight / Moonlight?
 
