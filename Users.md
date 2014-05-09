@@ -123,4 +123,7 @@ We're happy to notice that the following projects and products are using Mono.Ce
 * [Telerik AssemblyMinifier](http://www.telerik.com/products/silverlight/getting-started/assembly-minifier.aspx): reduce the size of Silverlight zap files
 * [GPU.NET](http://www.tidepowerd.com/): instrument assemblies to specific code on the GPU.
 
+### Development Environment
+* [Unity](http://www.unity3d.com): Unity is a game development ecosystem. Unity currently uses Mono as a scripting engine, and often has to perform analysis and manipulation of .NET binaries, all done with Cecil.
+
 All trademarks and brands are the property of their respective owners.
