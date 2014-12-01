@@ -1,3 +1,3 @@
-Cecil's code follows the "Mono's coding guildelines":http://mono-project.com/Coding_Guidelines with a few differences. We only use camelCase public parameters in the public API. Otherwise we use under_score_case parameters. The whole repository also uses unix style line endings (\n). 
+Cecil's code follows the "Mono's coding guidelines":http://mono-project.com/Coding_Guidelines with a few differences. We only use camelCase public parameters in the public API. Otherwise we use under_score_case parameters. The whole repository also uses unix style line endings (\n). 
 
 Please follow the coding convention when providing patches, as it makes it really easier to review and integrate.
