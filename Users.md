@@ -43,7 +43,7 @@ We're happy to notice that the following projects and products are using Mono.Ce
 ### Aspect Weavers
 * [SheepAOP](http://sheepaop.codeplex.com/): SheepAOP is yet another AOP tool for the .NET environment, inspired by AspectJ.
 * [AspectDNG](http://aspectdng.tigris.org/): AspectDNG is a static .NET aspect weaver.
-* [LinFu](http://code.google.com/p/linfu/): A framework that adds mixins, inversion of control, DbC, and other language features to the Common Language Runtime.
+* [LinFu](https://github.com/philiplaureano/LinFu/): A framework that adds mixins, inversion of control, DbC, and other language features to the Common Language Runtime.
 * [SetPoint](http://setpoint.codehaus.org/): SetPoint is yet another AOP engine.
 * [Compose*](http://janus.cs.utwente.nl:8000/twiki/bin/view/Composer/WebHome): ComposeStar is a project that aims at enhancing the power of component- and object-based programming.
 * [PostCrap](http://postcrap.codeplex.com/): PostCrap is a flyweight attribute based aspect injection .NET post compiler.
