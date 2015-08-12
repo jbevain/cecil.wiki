@@ -39,6 +39,7 @@ We're happy to notice that the following projects and products are using Mono.Ce
 * [MoMA](http://www.mono-project.com/MoMA): The Mono Migration Analyzer (MoMA) tool helps you identify issues you may have when porting your .NET application to Mono.
 * [OpenCover](http://sawilde.github.com/opencover/): An open source code coverage tool.
 * [NinjaTurtles](http://ninjaturtles.codeplex.com/): .NET/Mono mutation testing.
+* [Smocks](https://github.com/vanderkleij/Smocks):  Smocks is a library for mocking the normally unmockable. It can mock static and non-virtual methods and properties, amongst others.
 
 ### Aspect Weavers
 * [SheepAOP](http://sheepaop.codeplex.com/): SheepAOP is yet another AOP tool for the .NET environment, inspired by AspectJ.
