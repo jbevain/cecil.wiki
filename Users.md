@@ -64,7 +64,7 @@ We're happy to notice that the following projects and products are using Mono.Ce
 * [USS](http://uss.codeplex.com/): Universal Storage Services (USS) is an extensible programming model and runtime components for building data aware solutions on the .NET platform.
 
 ### Obfuscators
-* [Obfuscar](http://code.google.com/p/obfuscar/): Obfuscar is a basic obfuscator for .NET assemblies.
+* [Obfuscar](https://obfuscar.codeplex.com/): Obfuscar is a basic obfuscator for .NET assemblies.
 * [SharpObfuscator](http://codeplex.com/SharpObfuscator): It is a software protection tool, designed to help .NET developers efficiently protect their software.
 * [Confuser](http://confuser.codeplex.com/): Confuser is a obfuscator for .NET.
 
