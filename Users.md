@@ -23,6 +23,7 @@ We're happy to notice that the following projects and products are using Mono.Ce
 * [Reflexil](http://reflexil.net/): A plugin for .NET Reflector that allows you to modify your assemblies.
 * [LINQPad](http://www.linqpad.net/): A tool which lets you interactively query SQL databases with LINQ. 
 * [NDasm](http://ndasm.codeplex.com/): Visual Studio add-in that displays the CIL of .NET methods.
+* [CShell](http://cshell.net/): Interactive C# Scripting Environment 
 
 ### Code Quality & Metrics
 * [Gendarme](http://mono-project.com/Gendarme): Gendarme is a tool to find problems in programs.
