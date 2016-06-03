@@ -41,6 +41,7 @@ We're happy to notice that the following projects and products are using Mono.Ce
 * [OpenCover](http://sawilde.github.com/opencover/): An open source code coverage tool.
 * [NinjaTurtles](http://ninjaturtles.codeplex.com/): .NET/Mono mutation testing.
 * [Smocks](https://github.com/vanderkleij/Smocks):  Smocks is a library for mocking the normally unmockable. It can mock static and non-virtual methods and properties, amongst others.
+* [NUnit](https://github.com/nunit/nunit): The classic testing framework for .NET uses Cecil to decide which runtime and framework version to use in running tests as well as where and how to execute them.
 
 ### Aspect Weavers
 * [SheepAOP](http://sheepaop.codeplex.com/): SheepAOP is yet another AOP tool for the .NET environment, inspired by AspectJ.
