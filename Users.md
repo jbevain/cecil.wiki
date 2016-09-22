@@ -15,7 +15,6 @@ We're happy to notice that the following projects and products are using Mono.Ce
 * [ILSpy](http://www.ilspy.com): ILSpy is a Cecil based decompiler from the SharpDevelop team 
 * [Cecil.Decompiler](http://github.com/mono/cecil/tree/master/decompiler): Cecil.Decompiler is a library to decompile from CIL to C# or other languages based on Cecil.
 * [Cecil Studio](http://code.google.com/p/cecilstudio): Cecil Studio is an interface over Cecil and Cecil.Decompiler.
-* [dnSpy](https://github.com/0xd4d/dnSpy): dnSpy is an advanced .NET assembly editor, decompiler, and debugger.
 
 ### Development Environment
 * [SharpDevelop](http://www.icsharpcode.net/OpenSource/SD/): #develop (short for SharpDevelop) is a free IDE for C#, VB.NET and Boo projects on Microsoft's .NET platform.
