@@ -115,12 +115,13 @@ We're happy to notice that the following projects and products are using Mono.Ce
 * [Pacelab Suite](http://www.pace.de/en/group.php?myid=2&subid=0&mydataid=5): Knowledge-based engineering platform for multidisciplinary product modeling, design analysis, verification and optimization 
 
 ### Obfuscators
+* [ArmDot](https://www.armdot.com/): .Net protection tool with software licensing API
+* [CodeWall](http://www.codewall.com/): Commercial obfuscator
+* [DeepSea Obfuscator](http://www.deepseaobfuscator.com/): Commercial obfuscator
 * [Eazfuscator.NET](http://www.foss.kharkov.ua/g1/projects/eazfuscator/dotnet/): Free obfuscator for .NET platform
 * [{smartassembly}](http://www.smartassembly.com/): Commercial obfuscator
 * [XapOptimizer](http://www.componentone.com/SuperProducts/XapOptimizer/): reduce the size of Silverlight xap files
 * [XHEO DeployLX](http://xheo.com/products/code-protection): Commercial obfuscator
-* [DeepSea Obfuscator](http://www.deepseaobfuscator.com/): Commercial obfuscator
-* [CodeWall](http://www.codewall.com/): Commercial obfuscator
 
 ### Assembly manipulation
 * [Telerik AssemblyMinifier](http://www.telerik.com/products/silverlight/getting-started/assembly-minifier.aspx): reduce the size of Silverlight zap files
