@@ -76,6 +76,7 @@ We're happy to notice that the following projects and products are using Mono.Ce
 * [XAML Power Toys](http://karlshifflett.wordpress.com/xaml-power-toys/): XAML Power Toys is a Visual Studio 2008 SP1 add-in or a Visual Studio 2010 add-in that empowers WPF and Silverlight developers while working in the XAML editor.
 * [PowerShell Community Extensions](http://pscx.codeplex.com/): PowerShell Community Extensions (PSCX) is aimed at providing a widely useful set of additional cmdlets, providers, aliases, filters, functions and scripts for Windows PowerShell that members of the community have expressed interest in.
 * [Community Kit for SharePoint](http://cks.codeplex.com/): The Community Kit for SharePoint is a set of best practices, templates, Web Parts, tools, and source code that enables practically anyone to create a community website based on SharePoint technology for practically any group of people with a common interest.
+* [Cecilifier](https://github.com/adrianoc/cecilifier): A tool aiming to make it a little bit easier to learn Mono.Cecil 
 
 ## Closed Source
 
