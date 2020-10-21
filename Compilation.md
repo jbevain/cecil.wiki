@@ -16,3 +16,16 @@ If you need to adjust the Compilation to suit your needs, the following symbols 
 * `CF`
 
 You can also tweak the csproj to define the symbol `READ_ONLY`. This way, only the reading layer of Cecil gets compiled, for special cases where size matters.
+
+In order to create a NuGet package locally, you can do:
+```
+dotnet build -c:Release
+nuget pack Mono.Cecil.nuspec
+```
+This will create a file in your repository named Mono.Cecil.(version).nupkg
+
+This file can then be installed like so:
+```
+nuget install Mono.Cecil -Source <directory with Mono.Cecil.(version).nupkg> -OutputDirectory <install directory>
+```
+This will create a directory Mono.Cecil.(version) in the install directory.
