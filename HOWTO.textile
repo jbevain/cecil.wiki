@@ -79,3 +79,4 @@ var firstInstruction = method.Body.Instructions[0];
 		
 processor.InsertBefore(firstInstruction, newInstruction);
 ```
+
