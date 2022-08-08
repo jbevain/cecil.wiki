@@ -4,7 +4,7 @@ They are both scoped per @ModuleDefinition@. So, in a @ModuleDefinition@, a defi
 
 If you load Foo.dll using Cecil, @Foo.Bar@ will be a @TypeDefinition@, and the return type of the method @Baz@ will be a @TypeReference@ to @System.String@. @System.String@ is defined in the assembly mscorlib.dll, which means that if you open mscorlib.dll with Cecil, there will be a @System.String@ @TypeDefinition@ in it.
 
-The process of getting a definition from a reference is called resolving. All resolvable references in Cecil have @Resolve@ method. For instance, let's say you have loaded Foo.dll in Cecil, and that you want to Resolve the return type of the @Baz@ method:
+The process of getting a definition from a reference is called resolving. All resolvable references in Cecil have the @Resolve@ method. For instance, let's say you have loaded Foo.dll in Cecil, and that you want to Resolve the return type of the @Baz@ method:
 
 ```csharp
 ModuleDefinition module = ModuleDefinition.ReadModule ("Foo.dll");
