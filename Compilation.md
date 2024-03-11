@@ -7,7 +7,7 @@ To build Cecil, just run:
 
 ```
 dotnet build -c:Release
-```s
+```
 
 In order to create a NuGet package locally, you can do:
 
